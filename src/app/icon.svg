@@ -1,0 +1,21 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="globeBlue2" x1="15%" y1="5%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#4d7eac" />
+      <stop offset="50%" stop-color="#1c3f85" />
+      <stop offset="100%" stop-color="#0a1838" />
+    </linearGradient>
+    <linearGradient id="redGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ef5350" />
+      <stop offset="100%" stop-color="#c4151c" />
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="99" fill="#ffffff" />
+  <circle cx="100" cy="100" r="97" fill="none" stroke="#dc1f26" stroke-width="6" />
+  <circle cx="100" cy="82" r="55" fill="url(#globeBlue2)" />
+  <g stroke="#aac3e8" stroke-width="1.6" fill="none" opacity="0.55">
+    <ellipse cx="100" cy="82" rx="55" ry="19" />
+    <ellipse cx="100" cy="82" rx="19" ry="55" />
+  </g>
+  <text x="100" y="168" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="58" font-weight="900" fill="url(#redGrad2)" stroke="#ffffff" stroke-width="6" paint-order="stroke">DWT</text>
+</svg>
